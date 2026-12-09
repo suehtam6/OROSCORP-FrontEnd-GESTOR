@@ -60,13 +60,6 @@ const ICONES = {
       <path d="M14 6h0a6 6 0 0 1 6 6v3" />
     </svg>
   ),
-  gestor: (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-      <circle cx="12" cy="10" r="2.5" />
-      <path d="M8.5 16c.8-1.5 2-2.2 3.5-2.2s2.7.7 3.5 2.2" />
-    </svg>
-  ),
   addFuncionario: (
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
@@ -108,20 +101,12 @@ const PRINCIPAL = [
   { href: "/home", icone: ICONES.dashboard, texto: "DASHBOARD" },
   { href: "/setores", icone: ICONES.setores, texto: "SETORES" },
   { href: "/cameras", icone: ICONES.cameras, texto: "CÂMERAS" },
-  { href: "/ocorrencias", icone: ICONES.ocorrencias, texto: "OCORRÊNCIAS" },
-  { href: "/funcionarios", icone: ICONES.funcionarios, texto: "FUNCIONÁRIOS" },
-  { href: "/responsavel", icone: ICONES.funcionarios, texto: "RESPONSÁVEIS" },
-   { href: "/epis", icone: ICONES.setores, texto: "EPIs" },
+  { href: "/ocorrencias", icone: ICONES.ocorrencias, texto: "OCORRÊNCIAS" }
 
 ];
 
 const CADASTROS = [
-  { href: "/cadastroEPI", icone: ICONES.epi, texto: "EPI" },
-  { href: "/cadastrarGestor", icone: ICONES.gestor, texto: "RESPONSÁVEL" },
-  { href: "/cadastrarFuncionario", icone: ICONES.addFuncionario, texto: "FUNCIONÁRIO" },
-  { href: "/cadastrarOcorrencia", icone: ICONES.addOcorrencia, texto: "OCORRÊNCIA" },
-  { href: "/cadastrarSetor", icone: ICONES.addSetor, texto: "SETOR" },
-  { href: "/cadastrarCameras", icone: ICONES.addCamera, texto: "CÂMERA" },
+  { href: "/cadastrarOcorrencia", icone: ICONES.addOcorrencia, texto: "OCORRÊNCIA" }
 ];
 
 export default function Menu({ aberto = false, aoFechar }) {
@@ -179,7 +164,7 @@ const handleVoltar = async (e) => {
         <nav>
           {PRINCIPAL.map(renderLink)}
 
-          <p>CADASTROS</p>
+          <p>CADASTRO</p>
 
           {CADASTROS.map(renderLink)}
         </nav>
