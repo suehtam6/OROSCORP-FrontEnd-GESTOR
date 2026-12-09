@@ -1,0 +1,244 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modalContainer {
+  background-color: #161a22;
+  border: 1px solid #232936;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+}
+
+
+.modalCabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.modalCabecalho h3 {
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.modalFechar {
+  background: transparent;
+  border: none;
+  color: #8b949e;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.modalFechar:hover {
+  color: #ffffff;
+}
+
+
+.modalFormulario {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.modalInput {
+  flex: 1;
+  background: #0d1117;
+  border: 1px solid #21262d;
+  color: #f0f6fc;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  outline: none;
+}
+
+.modalInput:focus {
+  border-color: #ff6b00;
+}
+
+.modalBotaoAdicionar {
+  background: #ff6b00;
+  color: #ffffff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modalBotaoAdicionar:hover {
+  background: #e05d00;
+}
+
+
+.modalLista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+  margin-bottom: 26px;
+}
+
+
+.modalLista::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modalLista::-webkit-scrollbar-track {
+  background: #0d1117;
+  border-radius: 4px;
+}
+
+.modalLista::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+
+.modalLista::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+
+.modalItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d1117;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1px solid #21262d;
+}
+
+.modalItemTexto {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.modalItemTexto::before {
+  content: "•";
+  margin-right: 8px;
+}
+
+
+.modalAcoesItem {
+  display: flex;
+  gap: 8px;
+}
+
+.modalBotaoEditar {
+  background: #2d333b;
+  color: #adbac7;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modalBotaoEditar:hover {
+  background: #373e47;
+  color: #ffffff;
+}
+
+.modalBotaoExcluir {
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modalBotaoExcluir:hover {
+  background: #bb2d3b;
+}
+
+
+.modalInputEdicao {
+  flex: 1;
+  min-width: 0;
+  background: #161a22;
+  border: 1px solid #ff6b00;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-right: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.modalBotaoSalvar {
+  background: #238636;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.modalBotaoCancelarItem {
+  background: #30363d;
+  color: #c9d1d9;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.modalRodape {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modalBotaoConcluido {
+  background: #2d333b;
+  color: #adbac7;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modalBotaoConcluido:hover {
+  background: #373e47;
+  color: #ffffff;
+}
